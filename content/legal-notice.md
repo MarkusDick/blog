@@ -9,14 +9,14 @@ This is a private website.
 
 ### Legal Notice
 ```markdown
-Markus Dick
+Markus Spies
 Germany
 blog@markusdick.de
 ```
 
 ### Editorial Responsibility
 ```markdown
-Markus Dick
+Markus Spies
 blog@markusdick.de
 ```
 

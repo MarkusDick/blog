@@ -2,7 +2,7 @@ baseURL: https://markusdick.de/
 languageCode: en-us
 title: markus blog
 theme: PaperMod
-copyright: '© Markus Dick - All rights reserved'
+copyright: '© Markus Spies - All rights reserved'
 
 params:
   title: markus blog
