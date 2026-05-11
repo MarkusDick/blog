@@ -1,5 +1,5 @@
 baseURL: https://markusdick.de/
-languageCode: en-us
+locale: en-us
 title: markus blog
 theme: PaperMod
 copyright: '© Markus Spies - All rights reserved'
